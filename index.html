@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BEU Result Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>BEU Result Checker</h2>
+
+    <input id="reg" placeholder="Enter Registration Number" />
+
+    <select id="sem">
+      <option value="I">1st Semester</option>
+      <option value="II">2nd Semester</option>
+      <option value="III">3rd Semester</option>
+      <option value="IV">4th Semester</option>
+      <option value="V">5th Semester</option>
+      <option value="VI">6th Semester</option>
+      <option value="VII">7th Semester</option>
+      <option value="VIII">8th Semester</option>
+    </select>
+
+    <select id="session">
+      <option value="2023">2023</option>
+      <option value="2024">2024</option>
+      <option value="2025" selected>2025</option>
+      <option value="2026">2026</option>
+    </select>
+
+    <button onclick="checkResult()">Check Result</button>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
